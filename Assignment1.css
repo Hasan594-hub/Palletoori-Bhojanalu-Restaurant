@@ -1,0 +1,194 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf2;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url(../bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #ffffff;
+    padding: 25px 5%;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #fdfbfa;
+    padding-right: 15px;
+}
+
+
+/* Restaurant Logo */
+
+.logo h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.logo p {
+    font-size: 15px;
+    color: #ffcc70;
+}
+
+
+/* Main Menu Section */
+
+#menu {
+    padding: 40px 8%;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.menu-heading h2 {
+    font-size: 30px;
+    color: #5c2118;
+}
+
+.menu-heading p {
+    color: #777777;
+    margin-top: 8px;
+}
+
+
+/* Menu Category */
+
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.menu-category h2 {
+    color: #a33b20;
+    font-size: 25px;
+    border-bottom: 2px solid #e2a15c;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+
+/* Menu Cards */
+
+.menu-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border: 1px solid #e0c6a8;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 10px;
+    flex: 1 1 250px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.menu-card h3 {
+    color: #5c2118;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.menu-card span {
+    color: #d35400;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* About Us Section */
+
+#about {
+    background-color: #f3e2ce;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.about-content h2 {
+    color: #5c2118;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555555;
+}
+
+
+/* Footer Section */
+
+footer {
+    background-color: #35130f;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 15px 0;
+}
+
+footer h2 {
+    color: #ffcc70;
+    margin-bottom: 25px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.footer-content h3 {
+    color: #ffd9a0;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 14px;
+}
+
+.copyright {
+    border-top: 1px solid #76504a;
+    padding: 15px;
+    font-size: 13px;
+}
